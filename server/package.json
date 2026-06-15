@@ -1,0 +1,11 @@
+{
+  "name": "chore-app-server",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "date-fns": "^3.6.0",
+    "express": "^4.19.0"
+  }
+}

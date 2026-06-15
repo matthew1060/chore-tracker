@@ -1,0 +1,1 @@
+[{"chore_id":2,"title":"Call landlord","assignee_id":2,"assignee_name":"Bob","start_date":"2026-04-23","recurrence":"none","due_date":"2026-04-23","completed":false},{"chore_id":1,"title":"Clean kitchen","assignee_id":1,"assignee_name":"Alice","start_date":"2026-04-24","recurrence":"weekly","due_date":"2026-04-24","completed":false}]
